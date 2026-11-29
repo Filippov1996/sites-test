@@ -5,9 +5,10 @@ function App() {
   const [todos,setTodos] = useState(intialTodos);
   const [showMenu, setShowMenu] = useState(false);
 
-  const getHandleBurger = (evt)=>{
+  const getHandleBurger = (evt,test)=>{
       evt.preventDefault();
       setShowMenu(!showMenu);
+      console.log(test)
   }
 
   /*
