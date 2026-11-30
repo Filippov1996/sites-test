@@ -1,10 +1,10 @@
 import { useState } from "react";
-
+import { useSubmit } from "react-router-dom";
 const TodoAdd = (props)=>{
     const [title,setTitle]=useState('');
     const [desc,setDesc]=useState('');
     const [image,setImage]=useState('');
-
+    const submit = useSubmit();
     const handleimageChange=(evt)=>{
         const cFiles=evt.target.files;
         if(cFiles.length>0){
@@ -18,13 +18,9 @@ const TodoAdd = (props)=>{
         }
     };
     const handleFormSubmit =(evt)=>{
-                evt.preventDefault();
-                const newDeed  = {title,desc,image,done:false};
-                const date  = new Date();
-                newDeed.createdAt = date.toLocaleDateString();
-                newDeed.key = date.getTime();
-                props.add(newDeed);
-                evt.target.reset();
+               submit({title,desc,image},
+                      {action:'/add',method:"post"}
+               )
 
 };
 const handleFormReset = ()=>{

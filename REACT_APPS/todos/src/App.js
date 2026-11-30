@@ -1,8 +1,8 @@
-import intialTodos  from "./todos.js";
+//import intialTodos  from "./todos.js";
 import { useState } from "react";
 import { Outlet,NavLink} from "react-router-dom";
 function App() {
-  const [todos,setTodos] = useState(intialTodos);
+  //const [todos,setTodos] = useState(intialTodos);
   const [showMenu, setShowMenu] = useState(false);
 
   const getHandleBurger = (evt,test)=>{
@@ -32,7 +32,7 @@ function App() {
         <nav className="navbar is-light">
           <div className="navbar-brand">
               <NavLink to='/' className={({isActive})=>'navbar-item is-uppercase'+(isActive ? ' is-active':'')}>Todos</NavLink>
-              <a className={showMenu ? "navbar-burger is-active":"navbar-burger"} onClick={getHandleBurger}>
+              <a href="/" className={showMenu ? "navbar-burger is-active":"navbar-burger"} onClick={getHandleBurger}>
                 <span></span>
                 <span></span>
                 <span></span>
