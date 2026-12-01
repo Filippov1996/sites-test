@@ -18,6 +18,7 @@ const TodoAdd = (props)=>{
         }
     };
     const handleFormSubmit =(evt)=>{
+               evt.preventDefault();
                submit({title,desc,image},
                       {action:'/add',method:"post"}
                )
