@@ -1,8 +1,8 @@
 const Header=(props)=>{
     return(
-        <header class="header">
-           <div class="wrapper">
-               <a href="/" class="header__logo"><img src={props.logo} alt="logotype"/></a>
+        <header className="header">
+           <div className="wrapper">
+               <a href="/" className="header__logo"><img src={props.logo} alt="logotype"/></a>
            </div>
        </header>
     );

@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { useSubmit } from "react-router-dom";
-const TodoAdd = (props)=>{
+const TodoAdd = ()=>{
     const [title,setTitle]=useState('');
     const [desc,setDesc]=useState('');
     const [image,setImage]=useState('');
     const submit = useSubmit();
-    const handleimageChange=(evt)=>{
+    /*const handleimageChange=(evt)=>{
         const cFiles=evt.target.files;
         if(cFiles.length>0){
             const fileReader= new FileReader();
@@ -16,12 +16,13 @@ const TodoAdd = (props)=>{
         }else{
             setImage('');
         }
-    };
+    };*/
     const handleFormSubmit =(evt)=>{
                evt.preventDefault();
-               submit({title,desc,image},
+               submit(
+                      {title,desc,image},
                       {action:'/add',method:"post"}
-               )
+               );
 
 };
 const handleFormReset = ()=>{

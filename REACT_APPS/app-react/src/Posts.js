@@ -1,8 +1,10 @@
-const Posts = (props)=>{
-return(
+import { useLoaderData } from "react-router-dom";
+const Posts = ()=>{
+    const data = useLoaderData();
+    return(
    <section class="events">
            <div class="wrapper">
-                {props.list.map((item,index)=>(
+                {data.map((item,index)=>(
                     <div class="events__item" key={index}>
                    <div class="events__item-top">
                        <div class="events__item-td">
@@ -39,8 +41,8 @@ return(
                 ))}
 
            </div>
-    </section>
-);
+    </section>);
 
 }
+
 export default Posts;
