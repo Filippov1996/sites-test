@@ -1,0 +1,76 @@
+.t-slide {
+  background-image: url('../img/bg.jpg');
+  background-size: 100% 100%;
+}
+
+.folder {
+  position: absolute;
+  top: 112px;
+  left: 419px;
+  background-image: url('../img/folder.png');
+  background-size: 100% 100%;
+  width: 588px;
+  height: 602px;
+}
+
+.virus {
+  position: absolute;
+  background-image: url('../../../../shared/img/virus.png');
+  background-size: 100% 100%;
+
+  &.virus-1 {
+    top: 116px;
+    left: 68px;
+    animation: float 3s ease-in-out infinite;
+    width: 97px;
+    height: 97px;
+  }
+  &.virus-2 {
+    top: 216px;
+    left: 392px;
+    animation: float 4s ease-in-out infinite;
+    width: 51px;
+    height: 51px;
+  }
+  &.virus-3 {
+    top: 295px;
+    left: 27px;
+    animation: float 5s ease-in-out infinite;
+    width: 43px;
+    height: 43px;
+  }
+}
+
+.btn {
+  position: absolute;
+  top: 631px;
+  left: 541px;
+  cursor: pointer;
+  width: 225px;
+  height: 75px;
+}
+
+.blink {
+  animation: blink 1s ease-in-out forwards;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
