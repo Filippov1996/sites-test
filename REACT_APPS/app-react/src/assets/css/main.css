@@ -159,26 +159,33 @@ body{
 .account{
     padding-top:40px;
 }
-.account__wrapp{
+.account .wrapper{
     display: flex;
-    gap:20px;
-    margin-top: 20px;
+    justify-content: space-between;
+    align-items: stretch;
 }
-.account .col-l{
-    width: 60%;
+.account__wrapp{
+    width: 70%;
+    display: flex;
+    align-items: flex-start;
 }
-.account .col-r{
-    width: 30%;
+.account__fixed{
+position: sticky;
+top:0
+}
+.account h1{
+    margin:20px 0px;
 }
 .account__form{
     width: 100%;
 }
 .account__form-row{
     display: flex;
-    gap: 10px;
+    justify-content: space-between;
 }
 .account__form-input{
-    flex: 1;
+    border: none;
+    width: 32.5%;
     -webkit-box-shadow:3px 3px 10px 1px rgba(0, 0, 0, 0.27);
     box-shadow:3px 3px 10px 1px rgba(0, 0, 0, 0.27);
     padding: 15px 20px;
@@ -222,4 +229,196 @@ body{
     flex: 1;
     text-align: center;
     padding: 10px 10px;
+}
+.account__profile{
+    padding-top: 20px;
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.account__ava{
+    display: block;
+    width: 100px;
+    background: url(../img/bg/ava.jpg) no-repeat center;
+    background-size: cover;
+    display: block;
+    margin-bottom:10px;
+}
+.account__name{
+    font-size:18px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 0px;
+    display: block;
+    text-align: center;
+}
+.account__post{
+    font-size:16px;
+    font-weight: 400;
+    color: #000;
+    display: block;
+     text-align: center;
+}
+.account__data-wrapp{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.account__sidebar{
+    width: 27%;
+    padding: 30px 0px;
+    
+}
+.account__sidebar-title{
+color: #000;
+font-size: 20px;
+font-weight: 600;
+padding: 10px 0px 10px 20px;
+border-bottom: 1px solid #bababa;
+display: block;
+}
+.account__item{
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.account__item-desc{
+    font-size: 16px;
+    color: #000000;
+    opacity: 0.6;
+}
+.account__item-td{
+    display: flex;
+    flex-direction: column;
+}
+.account__item-td .title{
+    color: #000000;
+    font-size: 20px;
+    font-weight: 700;
+}
+.account__item-td .date{
+    color: #979797;
+    font-size: 15px;
+    font-weight: 400;
+}
+.account__item-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.account__item-top .place{
+    color: #0D38CE;
+    border: 1px solid #0D38CE;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 12.61px;
+    font-weight: 700;
+}
+.account__item-tags{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0px 0px;
+}
+.account__item-tags .tag{
+    background-color: #E4EAFF;
+    padding: 10px 30px;
+    color: #0D38CE;
+    font-size: 12.61px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+.account__data{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    margin-top: 10px;
+}
+.account__data .item{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    color: #0D38CE;
+    font-size: 12px;
+}
+.account__item{
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.account__item-desc{
+    font-size: 16px;
+    color: #000000;
+    opacity: 0.6;
+}
+.account__item-td{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.account__item-td .title{
+    color: #000000;
+    font-size: 20px;
+    font-weight: 700;
+}
+.account__item-td .date{
+    color: #979797;
+    font-size: 15px;
+    font-weight: 400;
+}
+.account__item-top{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px;
+}
+.account__item-top .place{
+    width: 100%;
+    color: #0D38CE;
+    border: 1px solid #0D38CE;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 12.61px;
+    font-weight: 700;
+    text-align: center;
+}
+.account__item-tags{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0px 0px;
+}
+.account__item-tags .tag{
+    background-color: #E4EAFF;
+    padding: 10px 10px;
+    color: #0D38CE;
+    font-size: 9px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+.account__data{
+    display: flex;
+    flex-direction:column;
+    gap:5px;
+    align-items: center;
+    margin-top: 10px;
+}
+.account__data .item{
+    width: 100%;
+    display: flex;
+    gap:10px;
+    align-items: center;
+    color: #0D38CE;
+    font-size: 12px;
 }

@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 const ToolsPanel = (props)=>{
 return(
     <div class="tools-panel">
-           <a href="#" class="icon">
+           <a href="/" class="icon">
                <img src={props.icon1} alt=""/>
            </a>
            <NavLink to="/account" className="icon">

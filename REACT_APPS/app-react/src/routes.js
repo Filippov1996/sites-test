@@ -8,7 +8,7 @@ import Account from './Account.js';
 const router =  createBrowserRouter(createRoutesFromElements(
     <Route path="/" element={<App></App>}>
         <Route index={true} element={<Posts/>} loader={getPosts}></Route>
-        <Route path="/account" element={<Account></Account>} action={addPost}></Route>
+        <Route path="/account" element={<Account></Account>} action={addPost} loader={getPosts}></Route>
     </Route>
 ));
 export default router;
