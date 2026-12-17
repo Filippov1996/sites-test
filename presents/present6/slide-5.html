@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>slide-5</title>
+    <link rel="stylesheet" href="shared/css/app.min.css" />
+    <link rel="stylesheet" href="slides/kipferon/slide-6/css/slide.min.css" />
+    <link rel="stylesheet" href="slides/kipferon/slide-6/css/slick.min.css" />
+    <script src="shared/js/meta.js"></script>
+    <script src="shared/js/app.min.js"></script>
+  </head>
+  <body data-prevent-left-swipe="true" data-prevent-right-swipe="true">
+    <div class="t-wrapper">
+      <article class="t-slide" id="main">
+        <header class="header"></header>
+
+        <section class="t-content">
+          <div class="content js-content"></div>
+          <div class="btn1 js-btn"></div>
+          <div class="btn2 js-btn"></div>
+          <div class="btn3 js-btn"></div>
+          <div class="btn4 js-btn"></div>
+          <div class="btn5 js-btn"></div>
+          <div class="btn6 js-btn"></div>
+          <div class="popup1 js-popup">
+            <div class="close"></div>
+            <div class="swipe-prev swipe hidden"></div>
+            <div class="swipe-next swipe"></div>
+            <div class="container">
+              <div
+                class="rev_slider slider-popup1"
+                data-lock-left-swipe="true"
+                data-lock-right-swipe="true"
+              >
+                <div class="rev_slide slide1">
+                  <div class="blur"></div>
+                </div>
+
+                <div class="rev_slide slide2">
+                  <div class="blur"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="popup2 js-popup"></div>
+          <div class="popup3 js-popup"></div>
+          <div class="popup4 js-popup"></div>
+          <div class="popup5 js-popup">
+            <div class="close"></div>
+            <div class="swipe-prev swipe hidden"></div>
+            <div class="swipe-next swipe"></div>
+            <div class="container">
+              <div
+                class="rev_slider slider-popup2"
+                data-lock-left-swipe="true"
+                data-lock-right-swipe="true"
+              >
+                <div class="rev_slide slide1">
+                  <div class="blur"></div>
+                </div>
+
+                <div class="rev_slide slide2">
+                  <div class="blur"></div>
+                </div>
+                <div class="rev_slide slide3">
+                  <div class="blur"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="popup6 js-popup"></div>
+        </section>
+        <footer class="footer">
+          <div class="hub">
+            <div class="hub-item info i-trigger" data-class="is-on" data-target="#info"></div>
+            <div class="hub-item file"></div>
+            <div class="hub-item instruction"></div>
+            <div
+              class="hub-item menu i-trigger"
+              data-toggle="is-on"
+              data-target="#menu-popup-1, .menu"
+            ></div>
+            <div class="hub-item back i-trigger" data-slide="slide-1"></div>
+          </div>
+        </footer>
+        <dialog class="i-dialog" id="menu-popup-1">
+          <article>
+            <section class="t-content">
+              <div class="popup">
+                <div class="menu-btn-container">
+                  <div class="menu-btn menu-btn-1 i-trigger action" data-branch="action">
+                    <p>Механизм действия</p>
+                  </div>
+                  <div class="menu-btn menu-btn-2 i-trigger competitors" data-branch="competitors">
+                    <p>Конкуренты</p>
+                  </div>
+
+                  <div class="menu-btn menu-btn-4 i-trigger guidelines" data-branch="guidelines">
+                    <p>Клинические рекомендаци</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger research" data-branch="research">
+                    <p class="active">Исследования</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger scheme" data-branch="scheme">
+                    <p>Схема приема</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger ecom" data-branch="ecom">
+                    <p>E-com</p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="close-place i-trigger"
+                data-toggle="is-on"
+                data-target="#menu-popup-1, .menu"
+              ></div>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="i-dialog i-trigger" data-toggle="is-on" data-target="#info" id="info">
+          <article>
+            <section class="t-content">
+              <div class="popup"></div>
+            </section>
+          </article>
+        </dialog>
+      </article>
+    </div>
+    <script src="slides/kipferon/slide-6/js/jquery.min.js"></script>
+    <script src="slides/kipferon/slide-6/js/slick.min.js"></script>
+    <script src="slides/kipferon/slide-6/js/sliders.js"></script>
+    <script>
+      const btn_popup1 = document.querySelectorAll('.js-btn')[0];
+      const btn_popup2 = document.querySelectorAll('.js-btn')[1];
+      const btn_popup3 = document.querySelectorAll('.js-btn')[2];
+      const btn_popup4 = document.querySelectorAll('.js-btn')[3];
+      const btn_popup5 = document.querySelectorAll('.js-btn')[4];
+      const btn_popup6 = document.querySelectorAll('.js-btn')[5];
+      const popup1 = document.querySelectorAll('.js-popup')[0];
+      const popup1_close = document.querySelectorAll('.popup1 .close')[0];
+      const popup2 = document.querySelectorAll('.js-popup')[1];
+      const popup3 = document.querySelectorAll('.js-popup')[2];
+      const popup4 = document.querySelectorAll('.js-popup')[3];
+      const popup5 = document.querySelectorAll('.js-popup')[4];
+      const popup5_close = document.querySelectorAll('.popup5 .close')[0];
+      const popup6 = document.querySelectorAll('.js-popup')[5];
+
+      const content = document.querySelectorAll('.js-content')[0];
+      btn_popup1.addEventListener('click', () => {
+        popup1.style.display = 'block';
+        content.style.display = 'none';
+      });
+      btn_popup2.addEventListener('click', () => {
+        popup2.style.display = 'block';
+        content.style.display = 'none';
+      });
+      btn_popup3.addEventListener('click', () => {
+        popup3.style.display = 'block';
+        content.style.display = 'none';
+      });
+      btn_popup4.addEventListener('click', () => {
+        popup4.style.display = 'block';
+        content.style.display = 'none';
+      });
+      btn_popup5.addEventListener('click', () => {
+        console.log('dd');
+        popup5.style.display = 'block';
+        content.style.display = 'none';
+      });
+      btn_popup6.addEventListener('click', () => {
+        popup6.style.display = 'block';
+        content.style.display = 'none';
+      });
+      popup1.addEventListener('click', () => {
+        popup6.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup1_close.addEventListener('click', () => {
+        popup1.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup2.addEventListener('click', () => {
+        popup2.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup3.addEventListener('click', () => {
+        popup3.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup4.addEventListener('click', () => {
+        popup4.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup5_close.addEventListener('click', () => {
+        popup5.style.display = 'none';
+        content.style.display = 'block';
+      });
+      popup6.addEventListener('click', () => {
+        popup6.style.display = 'none';
+        content.style.display = 'block';
+      });
+    </script>
+  </body>
+</html>

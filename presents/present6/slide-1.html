@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>slide-1</title>
+    <link rel="stylesheet" href="shared/css/app.min.css" />
+    <link rel="stylesheet" href="slides/kipferon/slide-2/css/slide.min.css" />
+    <script src="shared/js/meta.js"></script>
+    <script src="shared/js/app.min.js"></script>
+  </head>
+  <body data-prevent-left-swipe="true" data-prevent-right-swipe="true">
+    <div class="t-wrapper">
+      <article class="t-slide" id="main">
+        <header class="header"></header>
+        <section class="t-content">
+          <div class="btn-popup js-btn"></div>
+          <div class="popup-win js-popup"></div>
+        </section>
+        <footer class="footer">
+          <div class="hub">
+            <div class="hub-item info i-trigger" data-class="is-on" data-target="#info"></div>
+            <div class="hub-item file"></div>
+            <div class="hub-item instruction"></div>
+            <div
+              class="hub-item menu i-trigger"
+              data-toggle="is-on"
+              data-target="#menu-popup-1, .menu"
+            ></div>
+            <div class="hub-item back i-trigger" data-slide="index"></div>
+          </div>
+        </footer>
+        <dialog class="i-dialog" id="menu-popup-1">
+          <article>
+            <section class="t-content">
+              <div class="popup">
+                <div class="menu-btn-container">
+                  <div class="menu-btn menu-btn-1 i-trigger action" data-branch="action">
+                    <p>Механизм действия</p>
+                  </div>
+                  <div class="menu-btn menu-btn-2 i-trigger competitors" data-branch="competitors">
+                    <p>Конкуренты</p>
+                  </div>
+
+                  <div class="menu-btn menu-btn-4 i-trigger guidelines" data-branch="guidelines">
+                    <p>Клинические рекомендаци</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger research" data-branch="research">
+                    <p>Исследования</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger scheme" data-branch="scheme">
+                    <p>Схема приема</p>
+                  </div>
+                  <div class="menu-btn menu-btn-4 i-trigger ecom" data-branch="ecom">
+                    <p>E-com</p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="close-place i-trigger"
+                data-toggle="is-on"
+                data-target="#menu-popup-1, .menu"
+              ></div>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="i-dialog i-trigger" data-toggle="is-on" data-target="#info" id="info">
+          <article>
+            <section class="t-content">
+              <div class="popup"></div>
+            </section>
+          </article>
+        </dialog>
+      </article>
+    </div>
+    <script>
+      const btn_popup = document.querySelectorAll('.js-btn')[0];
+      const popup = document.querySelectorAll('.js-popup')[0];
+
+      btn_popup.addEventListener('click', () => {
+        popup.style.display = 'block';
+      });
+
+      popup.addEventListener('click', () => {
+        popup.style.display = 'none';
+      });
+    </script>
+  </body>
+</html>

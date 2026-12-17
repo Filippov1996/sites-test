@@ -1,0 +1,124 @@
+{
+  "slides": [
+    {
+      "mapname": "kip_orvi",
+      "name": "index",
+      "filename": "index.html",
+      "preview": "thumbs/index.png",
+      "ishidden": 0,
+      "position": 1
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_key_01",
+      "filename": "slide-1.html",
+      "preview": "thumbs/slide-1.png",
+      "ishidden": 0,
+      "position": 2
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_key_02",
+      "filename": "slide-2.html",
+      "preview": "thumbs/slide-2.png",
+      "ishidden": 0,
+      "position": 3
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_general_02",
+      "filename": "slide-3.html",
+      "preview": "thumbs/slide-3.png",
+      "ishidden": 0,
+      "position": 4
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_01",
+      "filename": "slide-4.html",
+      "preview": "thumbs/slide-4.png",
+      "ishidden": 0,
+      "position": 5
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_04",
+      "filename": "slide-5.html",
+      "preview": "thumbs/slide-5.png",
+      "ishidden": 0,
+      "position": 6
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_03",
+      "filename": "slide-6.html",
+      "preview": "thumbs/slide-6.png",
+      "ishidden": 0,
+      "position": 7
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_04",
+      "filename": "slide-7.html",
+      "preview": "thumbs/slide-7.png",
+      "ishidden": 0,
+      "position": 8
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_02",
+      "filename": "slide-8.html",
+      "preview": "thumbs/slide-8.png",
+      "ishidden": 0,
+      "position": 9
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_05",
+      "filename": "slide-9.html",
+      "preview": "thumbs/slide-9.png",
+      "ishidden": 0,
+      "position": 10
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_06",
+      "filename": "slide-10.html",
+      "preview": "thumbs/slide-10.png",
+      "ishidden": 0,
+      "position": 11
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_04",
+      "filename": "slide-11.html",
+      "preview": "thumbs/slide-11.png",
+      "ishidden": 0,
+      "position": 12
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_01",
+      "filename": "slide-12.html",
+      "preview": "thumbs/slide-12.png",
+      "ishidden": 0,
+      "position": 13
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_01_01",
+      "filename": "slide-13.html",
+      "preview": "thumbs/slide-13.png",
+      "ishidden": 0,
+      "position": 14
+    },
+    {
+      "mapname": "kip_orvi",
+      "name": "kip_1257_01_09_2026_benefit_01_02",
+      "filename": "slide-14.html",
+      "preview": "thumbs/slide-14.png",
+      "ishidden": 0,
+      "position": 15
+    }
+  ]
+}
