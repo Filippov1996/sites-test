@@ -50,7 +50,7 @@ return(
                     <div className="file">
 
                         <label className="file-label">
-                            <input className="file-input" type="file" accept="image/*" onChange={handleimageChange}/>
+                            <input className="file-input" type="file" accept="image/*" />
                             <span className="file-cta">
                                     <span className="file-label">
                                     Графическая иллюстрация ...

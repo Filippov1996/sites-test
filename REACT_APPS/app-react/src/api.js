@@ -18,4 +18,9 @@ const addPost = async ({request})=>{
       data_posts.push(newPosts);
      return redirect('/');
 }
-export {getPosts,addPost};
+const getPost = ({params}) =>{
+     const url = params.url;
+     const post = data_posts.find(current=>current.url===url);
+     return post;
+}
+export {getPosts,addPost,getPost};

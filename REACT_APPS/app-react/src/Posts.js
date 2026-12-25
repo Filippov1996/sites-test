@@ -1,10 +1,11 @@
-import { useLoaderData } from "react-router-dom";
+import { useLoaderData,Link } from "react-router-dom";
 const Posts = ()=>{
     const data = useLoaderData();
     return(
    <section class="events">
            <div class="wrapper">
                 {data.map((item,index)=>(
+                    
                     <div class="events__item" key={index}>
                    <div class="events__item-top">
                        <div class="events__item-td">
@@ -37,6 +38,7 @@ const Posts = ()=>{
                             Регистрация до {item.date_reg}
                        </span>
                    </div>
+                   <Link to={`/${item.url}`}  className="events__item-link">Подробнее</Link>         
                </div>
                 ))}
 
