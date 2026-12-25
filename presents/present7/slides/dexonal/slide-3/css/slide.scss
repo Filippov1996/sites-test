@@ -1,0 +1,47 @@
+.t-slide {
+  animation: blink-reverse 1s ease-in-out forwards;
+  background-image: url('../img/bg.jpg');
+  background-size: 100% 100%;
+}
+
+.btn {
+  position: absolute;
+  width: 569px;
+  height: 94px;
+  cursor: pointer;
+
+  &.btn-1 {
+    top: 429px;
+    left: 70px;
+  }
+  &.btn-2 {
+    top: 547px;
+    left: 71px;
+  }
+}
+
+#popup-1 {
+  .popup {
+    background-image: url('../img/popup-1.png');
+    background-size: 100% 100%;
+    width: 1024px;
+    height: 662px;
+  }
+}
+#popup-2 {
+  .popup {
+    background-image: url('../img/popup-2.png');
+    background-size: 100% 100%;
+    width: 1024px;
+    height: 662px;
+  }
+}
+
+@keyframes blink-reverse {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,74 @@
+.t-slide {
+  background: url('../img/bg.jpg') 0 0 / 100% no-repeat;
+}
+
+.virus {
+  position: absolute;
+  background: url('../../../../shared/img/virus.png') 0 0 / 100% no-repeat;
+
+  &.virus-1 {
+    top: 202px;
+    left: 937px;
+    width: 39px;
+    height: 39px;
+  }
+  &.virus-2 {
+    top: 233px;
+    left: 647px;
+    width: 86px;
+    height: 86px;
+  }
+  &.virus-3 {
+    top: 366px;
+    left: 678px;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.btn {
+  position: absolute;
+  cursor: pointer;
+
+  &.btn-1 {
+    top: 569px;
+    left: 78px;
+
+    width: 436px;
+    height: 62px;
+  }
+  &.btn-2 {
+    top: 588px;
+    left: 673px;
+    width: 305px;
+    height: 62px;
+  }
+}
+
+#ARVI {
+  .popup {
+    position: relative;
+    top: 60px;
+    background-image: url('../img/ARVI.png');
+    background-size: 100% 100%;
+    width: 762px;
+    height: 640px;
+  }
+}
+
+#symptoms {
+  .popup {
+    background-image: url('../img/symptoms.png');
+    background-size: 100% 100%;
+    width: 727px;
+    height: 700px;
+  }
+}
+
+#info {
+  .popup {
+    background: url('../img/info.png') 0 0 / 100% no-repeat;
+    width: 1024px;
+    height: 164px;
+  }
+}

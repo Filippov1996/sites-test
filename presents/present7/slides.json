@@ -1,0 +1,92 @@
+{
+  "slides": [
+    {
+      "mapname": "dexo_surgery",
+      "name": "index",
+      "filename": "index.html",
+      "preview": "thumbs/index.png",
+      "ishidden": 0,
+      "position": 1
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_general_01",
+      "filename": "slide-1.html",
+      "preview": "thumbs/slide-1.png",
+      "ishidden": 0,
+      "position": 2
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_key_01",
+      "filename": "slide-2.html",
+      "preview": "thumbs/slide-2.png",
+      "ishidden": 0,
+      "position": 3
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_01",
+      "filename": "slide-3.html",
+      "preview": "thumbs/slide-3.png",
+      "ishidden": 0,
+      "position": 4
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_02",
+      "filename": "slide-4.html",
+      "preview": "thumbs/slide-4.png",
+      "ishidden": 0,
+      "position": 5
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_03",
+      "filename": "slide-5.html",
+      "preview": "thumbs/slide-5.png",
+      "ishidden": 0,
+      "position": 6
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_04",
+      "filename": "slide-6.html",
+      "preview": "thumbs/slide-6.png",
+      "ishidden": 0,
+      "position": 7
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_05",
+      "filename": "slide-7.html",
+      "preview": "thumbs/slide-7.png",
+      "ishidden": 0,
+      "position": 8
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_06",
+      "filename": "slide-8.html",
+      "preview": "thumbs/slide-8.png",
+      "ishidden": 0,
+      "position": 9
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_08",
+      "filename": "slide-9.html",
+      "preview": "thumbs/slide-9.png",
+      "ishidden": 0,
+      "position": 10
+    },
+    {
+      "mapname": "dexo_surgery",
+      "name": "sng_dexo_1238_01_09_2026_benefit_09",
+      "filename": "slide-10.html",
+      "preview": "thumbs/slide-10.png",
+      "ishidden": 0,
+      "position": 11
+    }
+  ]
+}
