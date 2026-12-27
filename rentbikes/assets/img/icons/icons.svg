@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <defs>
+
+    <!-- ===== СТАРЫЕ (из первого сообщения) ===== -->
+
+    <symbol id="ic-blank" viewBox="0 0 24 24">
+      <rect width="24" height="24" fill="none"/>
+    </symbol>
+
+    <symbol id="ic-chevron-thick" viewBox="0 0 24 24">
+      <path d="M4 7l8 10 8-10" fill="none" stroke="#d4ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="ic-triangle" viewBox="0 0 24 24">
+      <path d="M7 4l12 8-12 8z" fill="#d4ff00"/>
+    </symbol>
+
+    <symbol id="ic-moto" viewBox="0 0 24 24">
+      <circle cx="6" cy="17" r="3" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <circle cx="18" cy="17" r="3" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <path d="M6 17h5l3-6h4l-2 6" fill="none" stroke="#d4ff00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 11l-2-4H6" fill="none" stroke="#d4ff00" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="ic-chevron-thin" viewBox="0 0 24 24">
+      <path d="M5 7l7 10 7-10" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="ic-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="#d4ff00" stroke-width="2.5"/>
+      <path d="M12 7v5l3 2" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="ic-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#d4ff00" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="ic-close-box" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+      <path d="M8 8l8 8M16 8l-8 8" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="ic-chat" viewBox="0 0 24 24">
+      <path d="M4 12a8 8 0 1 1 16 0c0 4.4-3.6 8-8 8H4l2-4a8 8 0 0 1-2-4z" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M9 11h6M9 14h4" stroke="#d4ff00" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="ic-deer" viewBox="0 0 24 24">
+      <path d="M12 21v-4m0 0c-3 0-5-2-5-5s2-5 5-5 5 2 5 5-2 5-5 5z" fill="none" stroke="#d4ff00" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M9 7L6 4M15 7l3-3M12 7V4" fill="none" stroke="#d4ff00" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="10" cy="12" r="0.8" fill="#d4ff00"/>
+      <circle cx="14" cy="12" r="0.8" fill="#d4ff00"/>
+    </symbol>
+
+    <symbol id="ic-search-grey" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6" fill="none" stroke="#d0d0d0" stroke-width="2"/>
+      <path d="M15 15l6 6" fill="none" stroke="#d0d0d0" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="ic-pin" viewBox="0 0 24 24">
+      <path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z" fill="#4CAF50"/>
+      <circle cx="12" cy="9" r="3" fill="#fff"/>
+      <path d="M12 2C8 2 5 5 5 9c0 2 1.5 4.5 3 7l4-7V2z" fill="#F44336"/>
+      <path d="M12 2v7l4-2c0-3-1.5-5-4-5z" fill="#2196F3"/>
+    </symbol>
+
+    <!-- ===== НОВЫЕ (из второго сообщения) ===== -->
+
+    <!-- 1. Чёрная лупа -->
+    <symbol id="ic-search-black" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6" fill="none" stroke="#000" stroke-width="2"/>
+      <path d="M15 15l6 6" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 2. Салатовая лупа -->
+    <symbol id="ic-search-lime" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <path d="M15 15l6 6" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 3. Серая лупа (более тёмная) -->
+    <symbol id="ic-search-grey2" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6" fill="none" stroke="#888" stroke-width="2"/>
+      <path d="M15 15l6 6" fill="none" stroke="#888" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 4. Чёрный флажок/уголок -->
+    <symbol id="ic-flag-black" viewBox="0 0 24 24">
+      <path d="M4 20V4l16 6-12 4v6z" fill="#000"/>
+    </symbol>
+
+    <!-- 5. Салатовая иконка редактирования (карандаш в круге) -->
+    <symbol id="ic-edit" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="#d4ff00" stroke-width="2.5"/>
+      <path d="M9 15l6-6 1.5 1.5-6 6H9v-1.5z" fill="#d4ff00"/>
+    </symbol>
+
+    <!-- 6. Салатовый документ/файл -->
+    <symbol id="ic-file" viewBox="0 0 24 24">
+      <path d="M6 3h9l4 4v14H6z" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M9 11h6M9 14h6M9 17h4" stroke="#d4ff00" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- 7. Чёрный силуэт (птица/лист/флажок) -->
+    <symbol id="ic-bird-black" viewBox="0 0 24 24">
+      <path d="M3 12c4-6 8-8 12-6 3 1.5 5 4 6 8-4-2-8-2-11 0-3 2-5 4-7 6 2-4 3-6 0-8z" fill="#000"/>
+    </symbol>
+
+    <!-- 8. Чёрный силуэт человека (профиль/бюст) -->
+    <symbol id="ic-user-black" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4" fill="#000"/>
+      <path d="M5 21c0-4 3-7 7-7s7 3 7 7z" fill="#000"/>
+    </symbol>
+
+    <!-- 9. Чёрная телефонная трубка -->
+    <symbol id="ic-phone-black" viewBox="0 0 24 24">
+      <path d="M5 4c0 8 7 15 15 15l2-4-4-2-2 2c-3-1-6-4-7-7l2-2-2-4z" fill="#000"/>
+    </symbol>
+
+    <!-- 10. Салатовый VK в квадрате -->
+    <symbol id="ic-vk" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="4" fill="#d4ff00"/>
+      <path d="M6 9h2c0 2 1 3 2 3V9h2v4c1 0 2-1 3-4h2c-1 3-2 5-4 6 1 1 2 2 3 3h-2c-1 0-2-1-2-2v2H8c-2 0-2-2-2-3V9z" fill="#fff"/>
+    </symbol>
+
+    <!-- 11. Салатовый человек с короной / профиль -->
+    <symbol id="ic-user-crown" viewBox="0 0 24 24">
+      <path d="M4 20c0-4 3-7 7-7s7 3 7 7z" fill="#d4ff00"/>
+      <circle cx="11" cy="7" r="3" fill="#d4ff00"/>
+      <path d="M8 4l3-2 3 2" fill="none" stroke="#d4ff00" stroke-width="1.5"/>
+    </symbol>
+
+    <!-- 12. Салатовое облачко с трубкой (WhatsApp-стиль) -->
+    <symbol id="ic-whatsapp" viewBox="0 0 24 24">
+      <path d="M4 12a8 8 0 1 1 16 0c0 4.4-3.6 8-8 8H4l2-4a8 8 0 0 1-2-4z" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M9 9c0 2 2 4 4 4l1-1-1.5-1-1 1c-1-0.5-2-1.5-2.5-2.5l1-1L9 9z" fill="#d4ff00"/>
+    </symbol>
+
+    <!-- 13. Пустая заглушка (дубль) -->
+    <symbol id="ic-blank2" viewBox="0 0 24 24">
+      <rect width="24" height="24" fill="none"/>
+    </symbol>
+
+    <!-- 14. Жёлтая стрелка-навигатор -->
+    <symbol id="ic-navigation" viewBox="0 0 24 24">
+      <path d="M3 3l18 6-8 4-4 8z" fill="#ffc107"/>
+    </symbol>
+
+    <!-- 15. Салатовый YouTube -->
+    <symbol id="ic-youtube" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="4" fill="#d4ff00"/>
+      <path d="M10 9l6 3-6 3z" fill="#fff"/>
+    </symbol>
+
+    <!-- 16. Салатовая схема/иерархия -->
+    <symbol id="ic-hierarchy" viewBox="0 0 24 24">
+      <rect x="9" y="3" width="6" height="6" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <rect x="3" y="15" width="6" height="6" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <rect x="15" y="15" width="6" height="6" fill="none" stroke="#d4ff00" stroke-width="2"/>
+      <path d="M12 9v3M6 12h12M6 12v3M18 12v3" fill="none" stroke="#d4ff00" stroke-width="2"/>
+    </symbol>
+
+    <!-- 17. Салатовый шеврон вниз в квадрате -->
+    <symbol id="ic-chevron-square" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="4" fill="#d4ff00"/>
+      <path d="M6 9l6 6 6-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- 18. Салатовый Одноклассники (человек) -->
+    <symbol id="ic-ok" viewBox="0 0 24 24">
+      <rect width="24" height="24" rx="4" fill="#d4ff00"/>
+      <circle cx="12" cy="8" r="3" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M8 18c0-3 2-5 4-5s4 2 4 5M9 15l3 2 3-2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- 19. Салатовая изогнутая стрелка/крюк -->
+    <symbol id="ic-hook" viewBox="0 0 24 24">
+      <path d="M5 18c0-6 4-10 10-10h4M15 4l4 4-4 4" fill="none" stroke="#d4ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- 20. Чёрная телефонная трубка (дубль) -->
+    <symbol id="ic-phone-black2" viewBox="0 0 24 24">
+      <path d="M5 4c0 8 7 15 15 15l2-4-4-2-2 2c-3-1-6-4-7-7l2-2-2-4z" fill="#000"/>
+    </symbol>
+
+  </defs>
+</svg>
