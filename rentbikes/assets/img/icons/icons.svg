@@ -2,11 +2,13 @@
   <defs>
 
     <!-- ===== СТАРЫЕ (из первого сообщения) ===== -->
-
+    <symbol id="ic-arrow-link" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>  
     <symbol id="ic-blank" viewBox="0 0 24 24">
       <rect width="24" height="24" fill="none"/>
     </symbol>
-
+      
     <symbol id="ic-chevron-thick" viewBox="0 0 24 24">
       <path d="M4 7l8 10 8-10" fill="none" stroke="#d4ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>

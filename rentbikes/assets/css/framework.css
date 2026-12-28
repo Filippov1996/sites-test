@@ -1,6 +1,7 @@
 :root{
-    --main_color:#DBF40C;
-    
+    --main-color:#DBF40C;
+    --dark-text:#000000;
+    --light-text:#FFFFFF;
 }
 .flex{
 	display: flex;
@@ -8,4 +9,15 @@
 .wrapper{
 	width: 90%;
 	margin: auto;
+}
+.h2-title{
+    font-size:2.4rem;
+    font-weight: 700;
+    color: var(--light-text);
+}
+.btn{
+    background-color: var(--main-color);
+    border-radius: 4px;
+    font-family: Roboto;
+    font-size:0.8rem
 }

@@ -8,66 +8,206 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/framework.css">
     <link rel="stylesheet" href="assets/css/reset.css">
     <link rel="stylesheet" href="assets/css/main.css"> 
     <link rel="stylesheet" href="assets/css/media-queries.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-	<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+	
 </head>
     <body>
         <div class="app">
-           <header class="header header_page_main">
+            <header class="header header_page_main">
+                <div class="bg">
                 <nav class="nav-menu nav-menu_desktop nav-menu_page_main">
                     <div class="wrapper">
                         <div class="nav-menu__wrap flex">
-                                <div class="nav-menu__col nav-menu__col_logo">
+                            <div class="nav-menu__col nav-menu__col_main">
+                                <div class="nav-menu__brand flex">
                                     <a class="nav-menu__logo" href="/">
                                         <img class="nav-menu__logo-img" src="assets/img/logotype.svg" alt="Логотип">
                                     </a>
+                      
+                                    <ul class="nav-menu__list flex">
+                                        <li class="nav-menu__item nav-menu__item_parent flex">
+                                            <a href="#" class="nav-menu__link">Аренда</a>
+                                            <span class="nav-menu__icon nav-menu__icon_drop">
+                                                <svg class="nav-menu__icon-svg" width="13" height="10">
+                                                    <use href="assets/img/icons/icons.svg#ic-chevron-thick"></use>
+                                                </svg>
+                                            </span>
+                                            <div class="nav-menu__children-window">
+                                                <div class="nav-menu__children-wrap">
+                                                    <div class="nav-menu__children-menu flex">
+                                                        <div class="nav-menu__children-col flex">
+                                                            <span class="nav-menu__children-title">Гараж</span>
+                                                            <ul class="nav-menu__children-list flex">
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Мотосалон</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Услуги</a>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="nav-menu__children-col flex">
+                                                            <span class="nav-menu__children-title">Бренды</span>
+                                                            <ul class="nav-menu__children-list flex">
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Yamaha</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Kawasaki</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Kawasaki</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Honda</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">BMW</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Harley Davidson</a>
+                                                                </li>
+                                                                <li class="nav-menu__subitem">
+                                                                    <a href="#" class="nav-menu__sublink">Suzuki</a>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="nav-menu__item">
+                                            <a href="#" class="nav-menu__link">Мотосалон</a>
+                                        </li>
+                                        <li class="nav-menu__item">
+                                            <a href="#" class="nav-menu__link">Услуги</a>
+                                        </li>
+                                        <li class="nav-menu__item">
+                                            <a href="#" class="nav-menu__link">О нас</a>
+                                        </li>
+                                        <li class="nav-menu__item">
+                                            <a href="#" class="nav-menu__link">Блог</a>
+                                        </li>
+                                        <li class="nav-menu__item">
+                                            <a href="#" class="nav-menu__link">Контакты</a>
+                                        </li>
+                                    </ul>
+                                    </div>
+                            </div>
+                            <div class="nav-menu__col nav-menu__col_actions flex">
+                                <div class="nav-menu__contacts flex">
+                                    <a href="tel:+79265576891" class="nav-menu__phone">+7 (926) 557-68-91</a>
+                                    <span class="nav-menu__schedule">с 10:00 до 23:00 (пн-вс)</span>
                                 </div>
-                                <div class="nav-menu__col nav-menu__col_nav">
-                                        <ul class="nav-menu__list flex">
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">Аренда</a>
-                                            </li>
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">Мотосалон</a>
-                                            </li>
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">Услуги</a>
-                                            </li>
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">О нас</a>
-                                            </li>
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">Блог</a>
-                                            </li>
-                                            <li class="nav-menu__item">
-                                                <a href="#" class="nav-menu__link">Контакты</a>
-                                            </li>
-                                        </ul>
+                                <div class="nav-menu__actions flex">
+                                    <button class="btn nav-menu__btn nav-menu__btn_search">
+                                        <svg class="nav-menu__btn-icon" width="24" height="24">
+                                            <use href="assets/img/icons/icons.svg#ic-search-black"></use>
+                                        </svg>
+                                    </button>
+                                    <button class="btn nav-menu__btn nav-menu__btn_callback">
+                                        Заказать звонок
+                                    </button>
+                                    <span class="nav-menu__status">Мы Online, работаем!</span>
                                 </div>
-                                <div class="nav-menu__col nav-menu__col_actions">
-                                       <div class="nav-menu__contacts">
-                                            <a href="#" class="nav-menu__phone">+7 (926) 557-68-91</a>
-                                            <span class="nav-menu__oh">с 10:00 до 23:00 (пн-вс)</span>
-                                        </div>
-                                        <div class="nav-menu__btns">
-                                            <button class="nav-menu__btn nav-menu__">
-                                                <svg width="24" height="24">
-                                                      <use href="#ic-search-grey2"></use>
-                                                    </svg>
-                                            </button>
-                                        </div>
-                                </div>
+                            </div>
                         </div>
                     </div>
                 </nav>
-           </header>
-            
-            
+                
+                
+                <div class="header__banner">
+                    <div class="wrapper">
+                        <h1 class="header__title">
+                            Прокат мотоциклов <span>в Москве</span>
+                        </h1>
+                        <ul class="header__list flex">
+                            <li class="header__list-item flex">
+                                <span class="header__list-bullit"></span> 
+                                <span><b>200+</b> мотоциклов в парке</span> 
+                            </li>
+                            <li class="header__list-item flex">
+                                <span class="header__list-bullit"></span> 
+                                <span><b>7000+</b> довольных клиентов с 2018 г.</span> 
+                            </li>
+                            <li class="header__list-item flex">
+                                <span class="header__list-bullit"></span> 
+                                <span>Большие скидки на долгосрок</span> 
+                            </li>
+                        </ul>
+                        <div class="nav-menu__actions">
+                            <a href="#" class="header__btn btn flex">
+                            Забронировать
+                            <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                            <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                            </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </header>
+            <section class="type">
+                <div class="wrapper flex">
+                    <h2 class="h2-title">Типы мотоциклов</h2>
+                    <div class="type__slider swiper js-slider-type">
+                       <div class="swiper-wrapper">
+                           <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                            <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                            <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                             <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                             <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                             <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                             <div class="swiper-slide">
+                            <a class="type__slider-item flex" href="#">
+                                <span class="type__slider-title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+             
         </div>
-    	<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+        
+        
+        
+    	<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
         <script src="assets/js/script.js"></script>
     </body>
 </html>
