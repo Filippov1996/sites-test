@@ -1,22 +1,22 @@
 
 	
 var slider_type = new Swiper('.js-slider-type', {
-    
-       slidesPerView: "auto",
-      breakpoints: {
-			  0: {
-				// When the window width is 600 or more
-					 spaceBetween:32,
-				},	
-                
-			   1024:{
-				    spaceBetween: 25,
-			   }
-      }
-      });
+    slidesPerView: "auto",
+    spaceBetween: 20,  
+    navigation: {
+        nextEl: ".js-btn-next",
+        prevEl: ".js-btn-prev"
+      }  
+});
 
-
-
+var slider_type = new Swiper('.js-slider-catalog', {
+    slidesPerView: "auto",
+    spaceBetween: 20,  
+    navigation: {
+        nextEl: ".js-btn-next",
+        prevEl: ".js-btn-prev"
+      }  
+});
 
 
 

@@ -16,7 +16,7 @@
 	
 </head>
     <body>
-        <div class="app">
+        <div class="app flex">
             <header class="header header_page_main">
                 <div class="bg">
                 <nav class="nav-menu nav-menu_desktop nav-menu_page_main">
@@ -151,58 +151,339 @@
                 </div>
                 </div>
             </header>
-            <section class="type">
+            <main class="main flex">
+                <section class="type">
                 <div class="wrapper flex">
                     <h2 class="h2-title">Типы мотоциклов</h2>
-                    <div class="type__slider swiper js-slider-type">
+                    <div class="type__slider js-slider-type">
                        <div class="swiper-wrapper">
                            <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Скутер</span>
+                                <img src="assets/img/type/type1.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                             <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Классические</span>
+                                <img src="assets/img/type/type2.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                             <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Внедорожные</span>
+                                <img src="assets/img/type/type3.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                              <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Спортивные</span>
+                                <img src="assets/img/type/type4.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                              <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Круизеры</span>
+                                <img src="assets/img/type/type5.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                              <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Спортивно-туристические</span>
+                                <img src="assets/img/type/type6.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
                              <div class="swiper-slide">
-                            <a class="type__slider-item flex" href="#">
-                                <span class="type__slider-title">Скутер</span>
-                                <img src="assets/img/type/type1.svg" alt="" class="type__slider-img">
+                            <a class="type__slider_item flex" href="#">
+                                <span class="type__slider_title">Эндуро</span>
+                                <img src="assets/img/type/type7.svg" alt="" class="type__slider_img">
                             </a>
                             </div>
+                        </div>
+                        <div class="btns-slider flex">
+                            <button class="btn-slider prev btn  js-btn-prev">
+                                 <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                            <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                            </svg>
+                            </button>
+                             <button class="btn-slider next btn js-btn-next">
+                                <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                            <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                            </svg>
+                            </button>
                         </div>
                     </div>
                 </div>
             </section>
-             
+            <section class="catalog-temp">
+                    <div class="wrapper flex">
+                         <h2 class="h2-title">Каталог</h2>
+                          <div class="catalog-temp__slider js-slider-catalog">
+                              <div class="swiper-wrapper">
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                                   <div class="swiper-slide">
+                                        <div class="catalog-temp__card flex">
+                                            <div class="catalog-temp__card_image flex">
+                                                <img src="assets/img/catalog/bike1.png" alt="">
+                                            </div>
+                                            <div class="catalog-temp__card-data flex">
+                                                <span class="catalog-temp__card_title">
+                                                    HONDA CB400SS
+                                                </span>
+                                                <div class="catalog-temp__card_characteristics flex">
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-speed"></use>
+                                                        </svg>
+                                                        <sapn class="val">162 км/ч</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-engine"></use>
+                                                        </svg>
+                                                        <sapn class="val">397 см³</sapn>
+                                                    </div>
+                                                    <div class="catalog-temp__card_characteristic flex">
+                                                        <svg class="nav-menu__btn-icon" width="12" height="12" fill="none">
+                                                            <use href="assets/img/icons/icons.svg#ic-weight-kg"></use>
+                                                        </svg>
+                                                        <span class="val">153 кг</span>
+                                                    </div>
+                                                   
+                                                </div>
+                                                 <span class="catalog-temp__card_price flex">
+                                                        <span class="val">от 1 900 ₽</span>
+                                                        <span class="val">в сутки</span>
+                                                 </span>
+                                                   <a href="" class="catalog-temp__card-btn btn">ЗАБРОНИРОВАТЬ</a>
+                                            </div>
+                                        
+                                        </div>
+                                   </div>
+                              
+                              
+                              
+                              
+                              </div>
+                              <div class="catalog-temp__bar-btns flex">
+                                  <a href="#" class="btn btn-link flex">Посмотреть все 
+                                  <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                            <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                                   </svg>
+                                  </a>
+                                  <div class="btns-slider flex">
+                              
+                                    <button class="btn-slider prev btn  js-btn-prev">
+                                         <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                    <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                                    </svg>
+                                    </button>
+                                     <button class="btn-slider next btn js-btn-next">
+                                        <svg class="nav-menu__btn-icon" width="18" height="18" fill="none">
+                                                    <use href="assets/img/icons/icons.svg#ic-arrow-link"></use>
+                                    </svg>
+                                    </button>
+                                    </div>
+                              </div>
+                              
+                          </div>
+                    </div>
+                </section>
+             </main>
         </div>
         
         
